@@ -12,10 +12,10 @@ Website Desa Karangrejo dibangun menggunakan arsitektur MVC (Model-View-Controll
 ┌─────────────────────────────────────────────────────────────┐
 │                    Presentation Layer                       │
 ├─────────────────────────────────────────────────────────────┤
-│  Frontend (Blade + Tailwind)  │  Admin Panel (Blade + JS)  │
-│  - Public Website             │  - Dashboard               │
-│  - Responsive Design          │  - Content Management      │
-│  - SEO Optimized             │  - User Management         │
+│  Frontend (Blade + Tailwind)  │  Admin Panel (Blade + JS)   │
+│  - Public Website             │  - Dashboard                │
+│  - Responsive Design          │  - Content Management       │
+│  - SEO Optimized             │  - User Management           │
 └─────────────────────────────────────────────────────────────┘
                               │
                               ▼
@@ -23,9 +23,9 @@ Website Desa Karangrejo dibangun menggunakan arsitektur MVC (Model-View-Controll
 │                    Application Layer                        │
 ├─────────────────────────────────────────────────────────────┤
 │                    Laravel Controllers                      │
-│  - Frontend Controllers      │  - Admin Controllers        │
-│  - API Controllers          │  - Auth Controllers         │
-│  - Resource Controllers     │  - CRUD Operations          │
+│  - Frontend Controllers      │  - Admin Controllers         │
+│  - API Controllers          │  - Auth Controllers           │
+│  - Resource Controllers     │  - CRUD Operations            │ 
 └─────────────────────────────────────────────────────────────┘
                               │
                               ▼
@@ -33,19 +33,19 @@ Website Desa Karangrejo dibangun menggunakan arsitektur MVC (Model-View-Controll
 │                    Business Logic Layer                     │
 ├─────────────────────────────────────────────────────────────┤
 │                    Models & Services                        │
-│  - Eloquent Models          │  - Business Services        │
-│  - Relationships           │  - Helper Classes           │
-│  - Validation Rules        │  - Custom Logic             │
+│  - Eloquent Models          │  - Business Services          │
+│  - Relationships           │  - Helper Classes              │
+│  - Validation Rules        │  - Custom Logic                │
 └─────────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────────┐
 │                    Data Access Layer                        │
 ├─────────────────────────────────────────────────────────────┤
-│  Database (MySQL)           │  File Storage               │
-│  - Migrations               │  - Local Storage            │
-│  - Seeders                  │  - Image Processing         │
-│  - Indexes                  │  - Backup System            │
+│  Database (MySQL)           │  File Storage                 │
+│  - Migrations               │  - Local Storage              │
+│  - Seeders                  │  - Image Processing           │
+│  - Indexes                  │  - Backup System              │
 └─────────────────────────────────────────────────────────────┘
 ```
 
