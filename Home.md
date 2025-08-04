@@ -39,7 +39,7 @@ Selamat datang di dokumentasi lengkap Website Desa Karangrejo!
 
 - 🐛 **Bug Report**: [Create Issue](https://github.com/luckydeva03/desa_karangrejo/issues/new?template=bug_report.md)
 - ✨ **Feature Request**: [Create Issue](https://github.com/luckydeva03/desa_karangrejo/issues/new?template=feature_request.md)
-- 💬 **Discussion**: [GitHub Discussions](https://github.com/luckydeva03/desa_karangrejo/discussions)
+- 💬 **Discussion**: [GitHub Discussions](https://github.com/luckydeva03/desa_karangrejo/discussions/1)
 - 📧 **Email**: thendeanrichard29@gmail.com
 
 ## 🤝 Kontribusi
