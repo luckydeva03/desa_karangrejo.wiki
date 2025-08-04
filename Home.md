@@ -48,7 +48,7 @@ Ingin berkontribusi pada dokumentasi? Silakan:
 1. Fork repository ini
 2. Edit file di folder `wiki/`
 3. Submit pull request
-4. Tim akan review dan merge
+4. Saya akan review dan merge
 
 ---
-**Dibuat dengan ❤️ untuk digitalisasi desa Indonesia**
+**Menuju digitalisasi desa Indonesia**
